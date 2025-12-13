@@ -1,0 +1,1 @@
+/Users/bobby/Project/Rust/_first_solana_DAPP/first-dapp/anchor/target/sbpf-solana-solana/release/libfirstdapp.rlib: /Users/bobby/Project/Rust/_first_solana_DAPP/first-dapp/anchor/programs/firstdapp/src/lib.rs

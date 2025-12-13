@@ -22,7 +22,7 @@ import {
 } from '../instructions';
 
 export const FIRSTDAPP_PROGRAM_ADDRESS =
-  'Count3AcZucFDPSFBAeHkQ6AvttieKUkyJ8HiQGhQwe' as Address<'Count3AcZucFDPSFBAeHkQ6AvttieKUkyJ8HiQGhQwe'>;
+  '4f9nFpAcfrM7HmGEzyXhJjTpjYjyu6sT3uqB8gVx4gXm' as Address<'4f9nFpAcfrM7HmGEzyXhJjTpjYjyu6sT3uqB8gVx4gXm'>
 
 export enum FirstdappAccount {
   Firstdapp,
@@ -121,7 +121,7 @@ export function identifyFirstdappInstruction(
 }
 
 export type ParsedFirstdappInstruction<
-  TProgram extends string = 'Count3AcZucFDPSFBAeHkQ6AvttieKUkyJ8HiQGhQwe',
+  TProgram extends string = '4f9nFpAcfrM7HmGEzyXhJjTpjYjyu6sT3uqB8gVx4gXm',
 > =
   | ({
       instructionType: FirstdappInstruction.Close;

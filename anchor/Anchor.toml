@@ -6,7 +6,7 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-firstdapp = "Count3AcZucFDPSFBAeHkQ6AvttieKUkyJ8HiQGhQwe"
+firstdapp = "4f9nFpAcfrM7HmGEzyXhJjTpjYjyu6sT3uqB8gVx4gXm"
 
 [registry]
 url = "https://api.apr.dev"
